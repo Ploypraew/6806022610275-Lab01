@@ -10,15 +10,18 @@ main {
   max-width: 560px;
   margin: 0 auto;
   padding: 24px;
-  background: #d9e8ec;
+  background: #ffffff;
   border-radius: 12px;
 }
 
 /* CP4 รอบที่สอง: ลองเปลี่ยนสีของหัวข้อ เช่น #c2410c */
 h1 {
-  color: #1f4e8c;
+  color: #002c65;
 }
 
 li {
   padding: 4px 0;
+}
+h2 {
+  color: #930101;
 }
